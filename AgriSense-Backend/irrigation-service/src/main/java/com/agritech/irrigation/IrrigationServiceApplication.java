@@ -1,0 +1,1 @@
+package com.agritech.irrigation; import org.springframework.boot.SpringApplication; import org.springframework.boot.autoconfigure.SpringBootApplication; @SpringBootApplication public class IrrigationServiceApplication { public static void main(String[] a){SpringApplication.run(IrrigationServiceApplication.class,a);} }

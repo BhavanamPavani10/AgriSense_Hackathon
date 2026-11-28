@@ -1,0 +1,1 @@
+package com.agritech.sensor; import org.springframework.boot.SpringApplication; import org.springframework.boot.autoconfigure.SpringBootApplication; @SpringBootApplication public class SensorServiceApplication { public static void main(String[] a){SpringApplication.run(SensorServiceApplication.class,a);} }
